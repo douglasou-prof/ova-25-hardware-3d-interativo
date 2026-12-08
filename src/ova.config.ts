@@ -38,7 +38,7 @@ export const ovaConfig: OvaConfig = {
     "Explorar modelos tridimensionais como recurso de estudo.",
     "Descrever o fluxo de dados entre os componentes.",
   ],
-  publico: 'Estudantes de 14 a 17 anos (Ensino Médio Técnico)',
+  publico: 'Estudantes dos cursos de informática',
   categoria: 'Produção Didático-Tecnológica / Objeto Virtual de Aprendizagem (OVA)',
   autor: {
     nome: "Douglas Barbosa Sousa",
